@@ -1,0 +1,40 @@
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 28px;
+  background:#fff;
+  border-bottom:1px solid #eee;
+  z-index: 10;
+}
+.header-left{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.logo{
+  width:64px;
+  height:64px;
+  object-fit:contain;
+  display:block;
+}
+.brand{
+  display:flex;
+  flex-direction:column;
+  line-height:1;
+}
+.brand-title{
+  font-family: 'Poppins', sans-serif;
+  color:#45207a;
+  font-weight:700;
+  font-size:18px;
+}
+.brand-sub{
+  font-size:12px;
+  color:#6b6b6b;
+  margin-top:3px;
+}
+.top-actions{display:flex;gap:12px;align-items:center}
+.btn-log{background:#45207a;color:#fff;padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+.link{background:none;border:none;color:#45207a;cursor:pointer;padding:8px 10px}
+.header-fixed { position: relative; }
